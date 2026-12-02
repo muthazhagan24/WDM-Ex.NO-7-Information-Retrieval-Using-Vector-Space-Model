@@ -3,7 +3,7 @@
 **DATE:**<br>
 **AIM:**<br>
 To implement Information Retrieval Using Vector Space Model in Python.<br>
-**Description:**<br>
+**Description:**<b
 Implementing Information Retrieval using the Vector Space Model in Python involves several steps, including preprocessing text data, constructing a term-document matrix, calculating TF-IDF scores, and performing similarity calculations between queries and documents. Below is a basic example using Python and libraries like nltk and sklearn to demonstrate Information Retrieval using the Vector Space Model.<br>
 **Procedure:**
 Define sample documents.
